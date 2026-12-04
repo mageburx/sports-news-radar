@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-04T06:10:21+00:00",
+  "last_run": "2026-12-04T15:07:36+00:00",
   "first_run": "2026-11-08T15:27:30+00:00",
   "sources": [
     {
@@ -25,8 +25,8 @@
       "name": "Manchester United · Portugal",
       "section": "manchester-united",
       "ok": true,
-      "count": 67,
-      "raw_count": 67,
+      "count": 70,
+      "raw_count": 70,
       "excluded": 0
     },
     {
@@ -34,8 +34,8 @@
       "name": "Liga Portugal · oficial",
       "section": "primeira-liga",
       "ok": true,
-      "count": 50,
-      "raw_count": 50,
+      "count": 70,
+      "raw_count": 70,
       "excluded": 0
     },
     {
@@ -43,8 +43,8 @@
       "name": "Primeira Liga · imprensa",
       "section": "primeira-liga",
       "ok": true,
-      "count": 28,
-      "raw_count": 28,
+      "count": 26,
+      "raw_count": 26,
       "excluded": 0
     },
     {
@@ -79,17 +79,18 @@
       "name": "Andebol português · imprensa",
       "section": "campeonato-portugues",
       "ok": true,
-      "count": 34,
-      "raw_count": 34,
+      "count": 29,
+      "raw_count": 29,
       "excluded": 0
     },
     {
       "id": "selecao-pt-oficial",
       "name": "FPA · Seleção portuguesa",
       "section": "selecao-portuguesa",
-      "ok": false,
-      "count": 0,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aportal.fpa.pt+%28%22Sele%C3%A7%C3%A3o+Nacional%22+O"
+      "ok": true,
+      "count": 15,
+      "raw_count": 15,
+      "excluded": 0
     },
     {
       "id": "selecao-pt-imprensa",
@@ -104,9 +105,10 @@
       "id": "andebol-dk-oficial",
       "name": "Tophåndbold · oficial",
       "section": "campeonato-dinamarques",
-      "ok": false,
+      "ok": true,
       "count": 0,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Atophaandbold.dk+%28Herreligaen+OR+Kvindeligaen+OR+h"
+      "raw_count": 0,
+      "excluded": 0
     },
     {
       "id": "andebol-dk-imprensa",
@@ -122,8 +124,8 @@
       "name": "EHF · oficial",
       "section": "ehf",
       "ok": true,
-      "count": 21,
-      "raw_count": 21,
+      "count": 28,
+      "raw_count": 28,
       "excluded": 0
     },
     {
@@ -131,8 +133,8 @@
       "name": "EHF · imprensa",
       "section": "ehf",
       "ok": true,
-      "count": 19,
-      "raw_count": 19,
+      "count": 24,
+      "raw_count": 24,
       "excluded": 0
     },
     {
@@ -140,8 +142,8 @@
       "name": "IHF · oficial",
       "section": "ihf",
       "ok": true,
-      "count": 17,
-      "raw_count": 17,
+      "count": 21,
+      "raw_count": 21,
       "excluded": 0
     },
     {
@@ -149,8 +151,8 @@
       "name": "IHF · imprensa",
       "section": "ihf",
       "ok": true,
-      "count": 23,
-      "raw_count": 23,
+      "count": 27,
+      "raw_count": 27,
       "excluded": 0
     },
     {
@@ -175,9 +177,10 @@
       "id": "dk-andebol-noticias",
       "name": "Håndbold · notícias dinamarquesas",
       "section": "campeonato-dinamarques",
-      "ok": false,
+      "ok": true,
       "count": 0,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28site%3Asport.tv2.dk+OR+site%3Atophaandbold.dk%29+%28Her"
+      "raw_count": 0,
+      "excluded": 0
     },
     {
       "id": "superliga-web",
@@ -199,12 +202,12 @@
     }
   ],
   "sources_total": 22,
-  "sources_ok": 19,
-  "articles_total": 3767,
-  "added": 129,
+  "sources_ok": 22,
+  "articles_total": 3812,
+  "added": 66,
   "translation_budget": {
     "date": "2026-12-04",
-    "characters": 64
+    "characters": 514
   },
   "nordic_filter": {
     "removed_from_archive": 0,
@@ -230,8 +233,8 @@
       }
     ]
   },
-  "translations_this_run": 0,
-  "translations_failed_this_run": 2,
-  "danish_english_translated": 47,
-  "danish_english_pending": 7
+  "translations_this_run": 8,
+  "translations_failed_this_run": 0,
+  "danish_english_translated": 52,
+  "danish_english_pending": 2
 }
