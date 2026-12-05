@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-04T22:38:41+00:00",
+  "last_run": "2026-12-05T04:31:12+00:00",
   "first_run": "2026-11-08T15:27:30+00:00",
   "sources": [
     {
@@ -43,8 +43,8 @@
       "name": "Primeira Liga · imprensa",
       "section": "primeira-liga",
       "ok": true,
-      "count": 46,
-      "raw_count": 46,
+      "count": 45,
+      "raw_count": 45,
       "excluded": 0
     },
     {
@@ -62,8 +62,8 @@
       "section": "superliga-dinamarquesa",
       "ok": true,
       "count": 2,
-      "raw_count": 4,
-      "excluded": 2
+      "raw_count": 5,
+      "excluded": 3
     },
     {
       "id": "andebol-pt-oficial",
@@ -79,8 +79,8 @@
       "name": "Andebol português · imprensa",
       "section": "campeonato-portugues",
       "ok": true,
-      "count": 30,
-      "raw_count": 30,
+      "count": 31,
+      "raw_count": 31,
       "excluded": 0
     },
     {
@@ -97,8 +97,8 @@
       "name": "Seleção portuguesa · imprensa",
       "section": "selecao-portuguesa",
       "ok": true,
-      "count": 7,
-      "raw_count": 7,
+      "count": 5,
+      "raw_count": 5,
       "excluded": 0
     },
     {
@@ -114,18 +114,17 @@
       "id": "andebol-dk-imprensa",
       "name": "Andebol dinamarquês · imprensa",
       "section": "campeonato-dinamarques",
-      "ok": true,
+      "ok": false,
       "count": 0,
-      "raw_count": 1,
-      "excluded": 1
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28%22Betoro+Herreligaen%22+OR+%22Bambuni+Kvindeligaen%22%"
     },
     {
       "id": "ehf-oficial",
       "name": "EHF · oficial",
       "section": "ehf",
       "ok": true,
-      "count": 31,
-      "raw_count": 31,
+      "count": 32,
+      "raw_count": 32,
       "excluded": 0
     },
     {
@@ -150,10 +149,9 @@
       "id": "ihf-imprensa",
       "name": "IHF · imprensa",
       "section": "ihf",
-      "ok": true,
-      "count": 29,
-      "raw_count": 29,
-      "excluded": 0
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22IHF%22+handball+%28world+championship+OR+federation%29+"
     },
     {
       "id": "dk-futebol-clubes",
@@ -177,10 +175,9 @@
       "id": "dk-andebol-noticias",
       "name": "Håndbold · notícias dinamarquesas",
       "section": "campeonato-dinamarques",
-      "ok": true,
+      "ok": false,
       "count": 0,
-      "raw_count": 0,
-      "excluded": 0
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(site:sport.tv2.dk+OR+site:tophaandbold.dk)+(Herreligaen+O"
     },
     {
       "id": "superliga-web",
@@ -202,18 +199,19 @@
     }
   ],
   "sources_total": 22,
-  "sources_ok": 22,
-  "articles_total": 3838,
-  "added": 54,
+  "sources_ok": 19,
+  "articles_total": 3844,
+  "added": 15,
   "translation_budget": {
-    "date": "2026-12-04",
-    "characters": 998
+    "date": "2026-12-05",
+    "characters": 475
   },
   "nordic_filter": {
     "removed_from_archive": 0,
     "excluded_on_fetch": 3,
     "reasons": {
-      "origem_norueguesa": 3
+      "origem_norueguesa": 2,
+      "sem_ligacao_a_liga": 1
     },
     "samples": [
       {
@@ -227,14 +225,14 @@
         "title": "Nielsen avslører: – Kan være slutt"
       },
       {
-        "id": "6c610e442dee2a05c5a7",
-        "reason": "origem_norueguesa",
-        "title": "Bambuni Kvindeligaen: Esbjerg - Ikast"
+        "id": "c14dcd0a87d48fb3c48c",
+        "reason": "sem_ligacao_a_liga",
+        "title": "FC Lincoln vs Midtjylland forhåndsomtale og kampanalyse: innbyrdes oppgjør, form og statistikk"
       }
     ]
   },
   "translations_this_run": 8,
   "translations_failed_this_run": 0,
-  "danish_english_translated": 54,
+  "danish_english_translated": 51,
   "danish_english_pending": 0
 }
