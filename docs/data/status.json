@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-07T03:38:46+00:00",
+  "last_run": "2026-12-07T15:49:51+00:00",
   "first_run": "2026-11-08T15:27:30+00:00",
   "sources": [
     {
@@ -34,8 +34,8 @@
       "name": "Liga Portugal · oficial",
       "section": "primeira-liga",
       "ok": true,
-      "count": 68,
-      "raw_count": 68,
+      "count": 64,
+      "raw_count": 64,
       "excluded": 0
     },
     {
@@ -43,8 +43,8 @@
       "name": "Primeira Liga · imprensa",
       "section": "primeira-liga",
       "ok": true,
-      "count": 43,
-      "raw_count": 43,
+      "count": 46,
+      "raw_count": 46,
       "excluded": 0
     },
     {
@@ -79,8 +79,8 @@
       "name": "Andebol português · imprensa",
       "section": "campeonato-portugues",
       "ok": true,
-      "count": 42,
-      "raw_count": 42,
+      "count": 40,
+      "raw_count": 40,
       "excluded": 0
     },
     {
@@ -88,8 +88,8 @@
       "name": "FPA · Seleção portuguesa",
       "section": "selecao-portuguesa",
       "ok": true,
-      "count": 17,
-      "raw_count": 17,
+      "count": 15,
+      "raw_count": 15,
       "excluded": 0
     },
     {
@@ -97,8 +97,8 @@
       "name": "Seleção portuguesa · imprensa",
       "section": "selecao-portuguesa",
       "ok": true,
-      "count": 5,
-      "raw_count": 5,
+      "count": 4,
+      "raw_count": 4,
       "excluded": 0
     },
     {
@@ -124,8 +124,8 @@
       "name": "EHF · oficial",
       "section": "ehf",
       "ok": true,
-      "count": 44,
-      "raw_count": 44,
+      "count": 49,
+      "raw_count": 49,
       "excluded": 0
     },
     {
@@ -133,8 +133,8 @@
       "name": "EHF · imprensa",
       "section": "ehf",
       "ok": true,
-      "count": 38,
-      "raw_count": 38,
+      "count": 37,
+      "raw_count": 37,
       "excluded": 0
     },
     {
@@ -142,8 +142,8 @@
       "name": "IHF · oficial",
       "section": "ihf",
       "ok": true,
-      "count": 21,
-      "raw_count": 21,
+      "count": 17,
+      "raw_count": 17,
       "excluded": 0
     },
     {
@@ -151,8 +151,8 @@
       "name": "IHF · imprensa",
       "section": "ihf",
       "ok": true,
-      "count": 28,
-      "raw_count": 28,
+      "count": 23,
+      "raw_count": 23,
       "excluded": 0
     },
     {
@@ -203,11 +203,11 @@
   ],
   "sources_total": 22,
   "sources_ok": 22,
-  "articles_total": 3976,
-  "added": 27,
+  "articles_total": 3994,
+  "added": 62,
   "translation_budget": {
     "date": "2026-12-07",
-    "characters": 534
+    "characters": 889
   },
   "nordic_filter": {
     "removed_from_archive": 0,
@@ -257,6 +257,6 @@
   },
   "translations_this_run": 8,
   "translations_failed_this_run": 0,
-  "danish_english_translated": 54,
+  "danish_english_translated": 55,
   "danish_english_pending": 0
 }
