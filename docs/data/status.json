@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-07T15:49:51+00:00",
+  "last_run": "2026-12-08T05:13:22+00:00",
   "first_run": "2026-11-08T15:27:30+00:00",
   "sources": [
     {
@@ -34,8 +34,8 @@
       "name": "Liga Portugal · oficial",
       "section": "primeira-liga",
       "ok": true,
-      "count": 64,
-      "raw_count": 64,
+      "count": 61,
+      "raw_count": 61,
       "excluded": 0
     },
     {
@@ -43,8 +43,8 @@
       "name": "Primeira Liga · imprensa",
       "section": "primeira-liga",
       "ok": true,
-      "count": 46,
-      "raw_count": 46,
+      "count": 48,
+      "raw_count": 48,
       "excluded": 0
     },
     {
@@ -70,8 +70,8 @@
       "name": "FPA · competições",
       "section": "campeonato-portugues",
       "ok": true,
-      "count": 2,
-      "raw_count": 2,
+      "count": 3,
+      "raw_count": 3,
       "excluded": 0
     },
     {
@@ -79,8 +79,8 @@
       "name": "Andebol português · imprensa",
       "section": "campeonato-portugues",
       "ok": true,
-      "count": 40,
-      "raw_count": 40,
+      "count": 36,
+      "raw_count": 36,
       "excluded": 0
     },
     {
@@ -97,8 +97,8 @@
       "name": "Seleção portuguesa · imprensa",
       "section": "selecao-portuguesa",
       "ok": true,
-      "count": 4,
-      "raw_count": 4,
+      "count": 3,
+      "raw_count": 3,
       "excluded": 0
     },
     {
@@ -124,8 +124,8 @@
       "name": "EHF · oficial",
       "section": "ehf",
       "ok": true,
-      "count": 49,
-      "raw_count": 49,
+      "count": 52,
+      "raw_count": 52,
       "excluded": 0
     },
     {
@@ -133,8 +133,8 @@
       "name": "EHF · imprensa",
       "section": "ehf",
       "ok": true,
-      "count": 37,
-      "raw_count": 37,
+      "count": 34,
+      "raw_count": 34,
       "excluded": 0
     },
     {
@@ -142,8 +142,8 @@
       "name": "IHF · oficial",
       "section": "ihf",
       "ok": true,
-      "count": 17,
-      "raw_count": 17,
+      "count": 16,
+      "raw_count": 16,
       "excluded": 0
     },
     {
@@ -151,8 +151,8 @@
       "name": "IHF · imprensa",
       "section": "ihf",
       "ok": true,
-      "count": 23,
-      "raw_count": 23,
+      "count": 25,
+      "raw_count": 25,
       "excluded": 0
     },
     {
@@ -203,25 +203,25 @@
   ],
   "sources_total": 22,
   "sources_ok": 22,
-  "articles_total": 3994,
-  "added": 62,
+  "articles_total": 4012,
+  "added": 92,
   "translation_budget": {
-    "date": "2026-12-07",
-    "characters": 889
+    "date": "2026-12-08",
+    "characters": 524
   },
   "nordic_filter": {
     "removed_from_archive": 0,
     "excluded_on_fetch": 7,
     "reasons": {
-      "origem_norueguesa": 3,
-      "sem_ligacao_a_liga": 3,
+      "origem_norueguesa": 2,
+      "sem_ligacao_a_liga": 4,
       "outra_competicao": 1
     },
     "samples": [
       {
-        "id": "1e4ee8a85cd618d22edc",
+        "id": "ca58ea1a793d3f0fe205",
         "reason": "origem_norueguesa",
-        "title": "«Moi» fikk pris etter kjempehøst"
+        "title": "Nielsen avslører: – Kan være slutt"
       },
       {
         "id": "196a21e61885075e6c61",
@@ -229,9 +229,9 @@
         "title": "H. Bødker statistikk: mål, målgivende og kamper per sesong | All Football"
       },
       {
-        "id": "ca58ea1a793d3f0fe205",
-        "reason": "origem_norueguesa",
-        "title": "Nielsen avslører: – Kan være slutt"
+        "id": "172069377a82fd088d90",
+        "reason": "sem_ligacao_a_liga",
+        "title": "Hjalte Boe Rasmussen statistikk: mål, målgivende og kamper per sesong (6. des.) | All Football"
       },
       {
         "id": "fa886c3eecf717763969",
