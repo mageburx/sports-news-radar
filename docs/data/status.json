@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-09T17:03:54+00:00",
+  "last_run": "2026-12-10T06:59:54+00:00",
   "first_run": "2026-11-08T15:27:30+00:00",
   "sources": [
     {
@@ -34,8 +34,8 @@
       "name": "Liga Portugal · oficial",
       "section": "primeira-liga",
       "ok": true,
-      "count": 67,
-      "raw_count": 67,
+      "count": 59,
+      "raw_count": 59,
       "excluded": 0
     },
     {
@@ -43,8 +43,8 @@
       "name": "Primeira Liga · imprensa",
       "section": "primeira-liga",
       "ok": true,
-      "count": 48,
-      "raw_count": 48,
+      "count": 46,
+      "raw_count": 46,
       "excluded": 0
     },
     {
@@ -70,8 +70,8 @@
       "name": "FPA · competições",
       "section": "campeonato-portugues",
       "ok": true,
-      "count": 4,
-      "raw_count": 4,
+      "count": 5,
+      "raw_count": 5,
       "excluded": 0
     },
     {
@@ -124,8 +124,8 @@
       "name": "EHF · oficial",
       "section": "ehf",
       "ok": true,
-      "count": 55,
-      "raw_count": 55,
+      "count": 50,
+      "raw_count": 50,
       "excluded": 0
     },
     {
@@ -133,8 +133,8 @@
       "name": "EHF · imprensa",
       "section": "ehf",
       "ok": true,
-      "count": 35,
-      "raw_count": 35,
+      "count": 32,
+      "raw_count": 32,
       "excluded": 0
     },
     {
@@ -142,8 +142,8 @@
       "name": "IHF · oficial",
       "section": "ihf",
       "ok": true,
-      "count": 17,
-      "raw_count": 17,
+      "count": 15,
+      "raw_count": 15,
       "excluded": 0
     },
     {
@@ -203,11 +203,11 @@
   ],
   "sources_total": 22,
   "sources_ok": 22,
-  "articles_total": 3923,
-  "added": 72,
+  "articles_total": 3934,
+  "added": 55,
   "translation_budget": {
-    "date": "2026-12-09",
-    "characters": 811
+    "date": "2026-12-10",
+    "characters": 624
   },
   "nordic_filter": {
     "removed_from_archive": 0,
@@ -233,9 +233,9 @@
         "title": "FC København målstatistikk 2011/12 (Europa League): Over 2,5, BTTS og holdt nullen | All Football"
       },
       {
-        "id": "c14dcd0a87d48fb3c48c",
+        "id": "717a742b2fa290a90060",
         "reason": "sem_ligacao_a_liga",
-        "title": "FC Lincoln vs Midtjylland forhåndsomtale og kampanalyse: innbyrdes oppgjør, form og statistikk"
+        "title": "Sønderjyske henter Morten Eskesen som ny hovedtrener"
       },
       {
         "id": "a6dd053abbcf082e016d",
@@ -246,6 +246,6 @@
   },
   "translations_this_run": 8,
   "translations_failed_this_run": 0,
-  "danish_english_translated": 57,
+  "danish_english_translated": 56,
   "danish_english_pending": 0
 }
