@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-11T00:25:03+00:00",
+  "last_run": "2026-12-11T16:36:09+00:00",
   "first_run": "2026-11-08T15:27:30+00:00",
   "sources": [
     {
@@ -34,8 +34,8 @@
       "name": "Liga Portugal · oficial",
       "section": "primeira-liga",
       "ok": true,
-      "count": 59,
-      "raw_count": 59,
+      "count": 66,
+      "raw_count": 66,
       "excluded": 0
     },
     {
@@ -43,8 +43,8 @@
       "name": "Primeira Liga · imprensa",
       "section": "primeira-liga",
       "ok": true,
-      "count": 41,
-      "raw_count": 41,
+      "count": 59,
+      "raw_count": 59,
       "excluded": 0
     },
     {
@@ -61,17 +61,17 @@
       "name": "3F Superliga · imprensa",
       "section": "superliga-dinamarquesa",
       "ok": true,
-      "count": 2,
-      "raw_count": 7,
-      "excluded": 5
+      "count": 1,
+      "raw_count": 5,
+      "excluded": 4
     },
     {
       "id": "andebol-pt-oficial",
       "name": "FPA · competições",
       "section": "campeonato-portugues",
       "ok": true,
-      "count": 5,
-      "raw_count": 5,
+      "count": 6,
+      "raw_count": 6,
       "excluded": 0
     },
     {
@@ -79,8 +79,8 @@
       "name": "Andebol português · imprensa",
       "section": "campeonato-portugues",
       "ok": true,
-      "count": 30,
-      "raw_count": 30,
+      "count": 27,
+      "raw_count": 27,
       "excluded": 0
     },
     {
@@ -97,18 +97,17 @@
       "name": "Seleção portuguesa · imprensa",
       "section": "selecao-portuguesa",
       "ok": true,
-      "count": 3,
-      "raw_count": 3,
+      "count": 2,
+      "raw_count": 2,
       "excluded": 0
     },
     {
       "id": "andebol-dk-oficial",
       "name": "Tophåndbold · oficial",
       "section": "campeonato-dinamarques",
-      "ok": true,
+      "ok": false,
       "count": 0,
-      "raw_count": 0,
-      "excluded": 0
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Atophaandbold.dk+%28Herreligaen+OR+Kvindeligaen+OR+h"
     },
     {
       "id": "andebol-dk-imprensa",
@@ -124,26 +123,25 @@
       "name": "EHF · oficial",
       "section": "ehf",
       "ok": true,
-      "count": 54,
-      "raw_count": 54,
+      "count": 53,
+      "raw_count": 53,
       "excluded": 0
     },
     {
       "id": "ehf-imprensa",
       "name": "EHF · imprensa",
       "section": "ehf",
-      "ok": true,
-      "count": 35,
-      "raw_count": 35,
-      "excluded": 0
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28%22EHF+Champions+League%22+OR+%22EHF+European+League%22"
     },
     {
       "id": "ihf-oficial",
       "name": "IHF · oficial",
       "section": "ihf",
       "ok": true,
-      "count": 16,
-      "raw_count": 16,
+      "count": 14,
+      "raw_count": 14,
       "excluded": 0
     },
     {
@@ -151,8 +149,8 @@
       "name": "IHF · imprensa",
       "section": "ihf",
       "ok": true,
-      "count": 22,
-      "raw_count": 22,
+      "count": 19,
+      "raw_count": 19,
       "excluded": 0
     },
     {
@@ -202,25 +200,20 @@
     }
   ],
   "sources_total": 22,
-  "sources_ok": 22,
-  "articles_total": 3900,
-  "added": 78,
+  "sources_ok": 20,
+  "articles_total": 3877,
+  "added": 92,
   "translation_budget": {
     "date": "2026-12-11",
-    "characters": 561
+    "characters": 948
   },
   "nordic_filter": {
     "removed_from_archive": 0,
-    "excluded_on_fetch": 5,
+    "excluded_on_fetch": 4,
     "reasons": {
-      "sem_ligacao_a_liga": 5
+      "sem_ligacao_a_liga": 4
     },
     "samples": [
-      {
-        "id": "196a21e61885075e6c61",
-        "reason": "sem_ligacao_a_liga",
-        "title": "H. Bødker statistikk: mål, målgivende og kamper per sesong | All Football"
-      },
       {
         "id": "172069377a82fd088d90",
         "reason": "sem_ligacao_a_liga",
