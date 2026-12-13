@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-13T01:21:07+00:00",
+  "last_run": "2026-12-13T14:42:20+00:00",
   "first_run": "2026-11-08T15:27:30+00:00",
   "sources": [
     {
@@ -34,8 +34,8 @@
       "name": "Liga Portugal · oficial",
       "section": "primeira-liga",
       "ok": true,
-      "count": 68,
-      "raw_count": 68,
+      "count": 69,
+      "raw_count": 69,
       "excluded": 0
     },
     {
@@ -70,8 +70,8 @@
       "name": "FPA · competições",
       "section": "campeonato-portugues",
       "ok": true,
-      "count": 7,
-      "raw_count": 7,
+      "count": 6,
+      "raw_count": 6,
       "excluded": 0
     },
     {
@@ -79,8 +79,8 @@
       "name": "Andebol português · imprensa",
       "section": "campeonato-portugues",
       "ok": true,
-      "count": 17,
-      "raw_count": 17,
+      "count": 20,
+      "raw_count": 20,
       "excluded": 0
     },
     {
@@ -97,8 +97,8 @@
       "name": "Seleção portuguesa · imprensa",
       "section": "selecao-portuguesa",
       "ok": true,
-      "count": 3,
-      "raw_count": 3,
+      "count": 2,
+      "raw_count": 2,
       "excluded": 0
     },
     {
@@ -124,8 +124,8 @@
       "name": "EHF · oficial",
       "section": "ehf",
       "ok": true,
-      "count": 51,
-      "raw_count": 51,
+      "count": 49,
+      "raw_count": 49,
       "excluded": 0
     },
     {
@@ -133,8 +133,8 @@
       "name": "EHF · imprensa",
       "section": "ehf",
       "ok": true,
-      "count": 31,
-      "raw_count": 31,
+      "count": 27,
+      "raw_count": 27,
       "excluded": 0
     },
     {
@@ -142,8 +142,8 @@
       "name": "IHF · oficial",
       "section": "ihf",
       "ok": true,
-      "count": 15,
-      "raw_count": 15,
+      "count": 20,
+      "raw_count": 20,
       "excluded": 0
     },
     {
@@ -151,8 +151,8 @@
       "name": "IHF · imprensa",
       "section": "ihf",
       "ok": true,
-      "count": 22,
-      "raw_count": 22,
+      "count": 21,
+      "raw_count": 21,
       "excluded": 0
     },
     {
@@ -203,11 +203,11 @@
   ],
   "sources_total": 22,
   "sources_ok": 22,
-  "articles_total": 3798,
-  "added": 76,
+  "articles_total": 3744,
+  "added": 66,
   "translation_budget": {
     "date": "2026-12-13",
-    "characters": 469
+    "characters": 582
   },
   "nordic_filter": {
     "removed_from_archive": 0,
@@ -233,8 +233,8 @@
       }
     ]
   },
-  "translations_this_run": 8,
-  "translations_failed_this_run": 0,
+  "translations_this_run": 0,
+  "translations_failed_this_run": 2,
   "danish_english_translated": 56,
   "danish_english_pending": 0
 }
