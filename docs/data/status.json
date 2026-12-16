@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-16T09:53:51+00:00",
+  "last_run": "2026-12-16T19:58:18+00:00",
   "first_run": "2026-11-08T15:27:30+00:00",
   "sources": [
     {
@@ -43,8 +43,8 @@
       "name": "Primeira Liga · imprensa",
       "section": "primeira-liga",
       "ok": true,
-      "count": 47,
-      "raw_count": 47,
+      "count": 46,
+      "raw_count": 46,
       "excluded": 0
     },
     {
@@ -70,8 +70,8 @@
       "name": "FPA · competições",
       "section": "campeonato-portugues",
       "ok": true,
-      "count": 7,
-      "raw_count": 7,
+      "count": 9,
+      "raw_count": 9,
       "excluded": 0
     },
     {
@@ -88,8 +88,8 @@
       "name": "FPA · Seleção portuguesa",
       "section": "selecao-portuguesa",
       "ok": true,
-      "count": 3,
-      "raw_count": 3,
+      "count": 6,
+      "raw_count": 6,
       "excluded": 0
     },
     {
@@ -97,8 +97,8 @@
       "name": "Seleção portuguesa · imprensa",
       "section": "selecao-portuguesa",
       "ok": true,
-      "count": 3,
-      "raw_count": 3,
+      "count": 4,
+      "raw_count": 4,
       "excluded": 0
     },
     {
@@ -124,8 +124,8 @@
       "name": "EHF · oficial",
       "section": "ehf",
       "ok": true,
-      "count": 59,
-      "raw_count": 59,
+      "count": 60,
+      "raw_count": 60,
       "excluded": 0
     },
     {
@@ -133,8 +133,8 @@
       "name": "EHF · imprensa",
       "section": "ehf",
       "ok": true,
-      "count": 25,
-      "raw_count": 25,
+      "count": 22,
+      "raw_count": 22,
       "excluded": 0
     },
     {
@@ -142,8 +142,8 @@
       "name": "IHF · oficial",
       "section": "ihf",
       "ok": true,
-      "count": 13,
-      "raw_count": 13,
+      "count": 12,
+      "raw_count": 12,
       "excluded": 0
     },
     {
@@ -203,11 +203,11 @@
   ],
   "sources_total": 22,
   "sources_ok": 22,
-  "articles_total": 3855,
-  "added": 48,
+  "articles_total": 3853,
+  "added": 45,
   "translation_budget": {
     "date": "2026-12-16",
-    "characters": 608
+    "characters": 1111
   },
   "nordic_filter": {
     "removed_from_archive": 0,
@@ -251,6 +251,6 @@
   },
   "translations_this_run": 8,
   "translations_failed_this_run": 0,
-  "danish_english_translated": 56,
+  "danish_english_translated": 57,
   "danish_english_pending": 0
 }
