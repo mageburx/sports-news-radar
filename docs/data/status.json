@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-15T21:53:11+00:00",
+  "last_run": "2026-12-16T09:53:51+00:00",
   "first_run": "2026-11-08T15:27:30+00:00",
   "sources": [
     {
@@ -43,8 +43,8 @@
       "name": "Primeira Liga · imprensa",
       "section": "primeira-liga",
       "ok": true,
-      "count": 53,
-      "raw_count": 53,
+      "count": 47,
+      "raw_count": 47,
       "excluded": 0
     },
     {
@@ -62,8 +62,8 @@
       "section": "superliga-dinamarquesa",
       "ok": true,
       "count": 0,
-      "raw_count": 5,
-      "excluded": 5
+      "raw_count": 4,
+      "excluded": 4
     },
     {
       "id": "andebol-pt-oficial",
@@ -79,8 +79,8 @@
       "name": "Andebol português · imprensa",
       "section": "campeonato-portugues",
       "ok": true,
-      "count": 20,
-      "raw_count": 20,
+      "count": 18,
+      "raw_count": 18,
       "excluded": 0
     },
     {
@@ -88,8 +88,8 @@
       "name": "FPA · Seleção portuguesa",
       "section": "selecao-portuguesa",
       "ok": true,
-      "count": 5,
-      "raw_count": 5,
+      "count": 3,
+      "raw_count": 3,
       "excluded": 0
     },
     {
@@ -116,16 +116,16 @@
       "section": "campeonato-dinamarques",
       "ok": true,
       "count": 0,
-      "raw_count": 1,
-      "excluded": 1
+      "raw_count": 2,
+      "excluded": 2
     },
     {
       "id": "ehf-oficial",
       "name": "EHF · oficial",
       "section": "ehf",
       "ok": true,
-      "count": 53,
-      "raw_count": 53,
+      "count": 59,
+      "raw_count": 59,
       "excluded": 0
     },
     {
@@ -133,8 +133,8 @@
       "name": "EHF · imprensa",
       "section": "ehf",
       "ok": true,
-      "count": 21,
-      "raw_count": 21,
+      "count": 25,
+      "raw_count": 25,
       "excluded": 0
     },
     {
@@ -203,18 +203,18 @@
   ],
   "sources_total": 22,
   "sources_ok": 22,
-  "articles_total": 3840,
-  "added": 136,
+  "articles_total": 3855,
+  "added": 48,
   "translation_budget": {
-    "date": "2026-12-15",
-    "characters": 1206
+    "date": "2026-12-16",
+    "characters": 608
   },
   "nordic_filter": {
     "removed_from_archive": 0,
     "excluded_on_fetch": 6,
     "reasons": {
-      "sem_ligacao_a_liga": 5,
-      "origem_norueguesa": 1
+      "sem_ligacao_a_liga": 4,
+      "origem_norueguesa": 2
     },
     "samples": [
       {
@@ -233,24 +233,24 @@
         "title": "Aaron Seydel statistikk: mål, målgivende og kamper per sesong | All Football"
       },
       {
-        "id": "4ba1669f7207a664ac33",
+        "id": "4401e162426c905cc4f6",
         "reason": "sem_ligacao_a_liga",
-        "title": "Viktor Daðason FC 27 rating: 64, statistikk og spillestiler | All Football"
-      },
-      {
-        "id": "717a742b2fa290a90060",
-        "reason": "sem_ligacao_a_liga",
-        "title": "Sønderjyske henter Morten Eskesen som ny hovedtrener"
+        "title": "Rasmus Carstensen FC 27 rating: 69, statistikk og spillestiler | All Football"
       },
       {
         "id": "f2b902575194fb14c86c",
         "reason": "origem_norueguesa",
         "title": "Bambuni Kvindeligaen: Esbjerg - Odense"
+      },
+      {
+        "id": "6c610e442dee2a05c5a7",
+        "reason": "origem_norueguesa",
+        "title": "Bambuni Kvindeligaen: Esbjerg - Ikast"
       }
     ]
   },
   "translations_this_run": 8,
   "translations_failed_this_run": 0,
-  "danish_english_translated": 57,
+  "danish_english_translated": 56,
   "danish_english_pending": 0
 }
