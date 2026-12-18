@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-18T14:06:55+00:00",
+  "last_run": "2026-12-18T19:04:05+00:00",
   "first_run": "2026-11-08T15:27:30+00:00",
   "sources": [
     {
@@ -70,8 +70,8 @@
       "name": "FPA · competições",
       "section": "campeonato-portugues",
       "ok": true,
-      "count": 5,
-      "raw_count": 5,
+      "count": 6,
+      "raw_count": 6,
       "excluded": 0
     },
     {
@@ -79,25 +79,26 @@
       "name": "Andebol português · imprensa",
       "section": "campeonato-portugues",
       "ok": true,
-      "count": 26,
-      "raw_count": 26,
+      "count": 27,
+      "raw_count": 27,
       "excluded": 0
     },
     {
       "id": "selecao-pt-oficial",
       "name": "FPA · Seleção portuguesa",
       "section": "selecao-portuguesa",
-      "ok": false,
-      "count": 0,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aportal.fpa.pt+%28%22Sele%C3%A7%C3%A3o+Nacional%22+O"
+      "ok": true,
+      "count": 7,
+      "raw_count": 7,
+      "excluded": 0
     },
     {
       "id": "selecao-pt-imprensa",
       "name": "Seleção portuguesa · imprensa",
       "section": "selecao-portuguesa",
       "ok": true,
-      "count": 3,
-      "raw_count": 3,
+      "count": 4,
+      "raw_count": 4,
       "excluded": 0
     },
     {
@@ -113,26 +114,28 @@
       "id": "andebol-dk-imprensa",
       "name": "Andebol dinamarquês · imprensa",
       "section": "campeonato-dinamarques",
-      "ok": false,
+      "ok": true,
       "count": 0,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28%22Betoro+Herreligaen%22+OR+%22Bambuni+Kvindeligaen%22%"
+      "raw_count": 0,
+      "excluded": 0
     },
     {
       "id": "ehf-oficial",
       "name": "EHF · oficial",
       "section": "ehf",
       "ok": true,
-      "count": 47,
-      "raw_count": 47,
+      "count": 48,
+      "raw_count": 48,
       "excluded": 0
     },
     {
       "id": "ehf-imprensa",
       "name": "EHF · imprensa",
       "section": "ehf",
-      "ok": false,
-      "count": 0,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28%22EHF+Champions+League%22+OR+%22EHF+European+League%22"
+      "ok": true,
+      "count": 27,
+      "raw_count": 27,
+      "excluded": 0
     },
     {
       "id": "ihf-oficial",
@@ -147,9 +150,10 @@
       "id": "ihf-imprensa",
       "name": "IHF · imprensa",
       "section": "ihf",
-      "ok": false,
-      "count": 0,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22IHF%22+handball+%28world+championship+OR+federation%29+"
+      "ok": true,
+      "count": 9,
+      "raw_count": 9,
+      "excluded": 0
     },
     {
       "id": "dk-futebol-clubes",
@@ -198,12 +202,12 @@
     }
   ],
   "sources_total": 22,
-  "sources_ok": 18,
-  "articles_total": 3979,
+  "sources_ok": 22,
+  "articles_total": 3985,
   "added": 39,
   "translation_budget": {
     "date": "2026-12-18",
-    "characters": 1686
+    "characters": 2255
   },
   "nordic_filter": {
     "removed_from_archive": 0,
