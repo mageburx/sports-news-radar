@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-19T08:18:52+00:00",
+  "last_run": "2026-12-19T14:24:23+00:00",
   "first_run": "2026-11-08T15:27:30+00:00",
   "sources": [
     {
@@ -7,8 +7,8 @@
       "name": "Manchester United · oficial",
       "section": "manchester-united",
       "ok": true,
-      "count": 69,
-      "raw_count": 69,
+      "count": 70,
+      "raw_count": 70,
       "excluded": 0
     },
     {
@@ -43,8 +43,8 @@
       "name": "Primeira Liga · imprensa",
       "section": "primeira-liga",
       "ok": true,
-      "count": 50,
-      "raw_count": 50,
+      "count": 51,
+      "raw_count": 51,
       "excluded": 0
     },
     {
@@ -62,8 +62,8 @@
       "section": "superliga-dinamarquesa",
       "ok": true,
       "count": 0,
-      "raw_count": 3,
-      "excluded": 3
+      "raw_count": 2,
+      "excluded": 2
     },
     {
       "id": "andebol-pt-oficial",
@@ -97,8 +97,8 @@
       "name": "Seleção portuguesa · imprensa",
       "section": "selecao-portuguesa",
       "ok": true,
-      "count": 4,
-      "raw_count": 4,
+      "count": 5,
+      "raw_count": 5,
       "excluded": 0
     },
     {
@@ -133,8 +133,8 @@
       "name": "EHF · imprensa",
       "section": "ehf",
       "ok": true,
-      "count": 26,
-      "raw_count": 26,
+      "count": 28,
+      "raw_count": 28,
       "excluded": 0
     },
     {
@@ -142,8 +142,8 @@
       "name": "IHF · oficial",
       "section": "ihf",
       "ok": true,
-      "count": 14,
-      "raw_count": 14,
+      "count": 15,
+      "raw_count": 15,
       "excluded": 0
     },
     {
@@ -203,28 +203,23 @@
   ],
   "sources_total": 22,
   "sources_ok": 22,
-  "articles_total": 4016,
-  "added": 41,
+  "articles_total": 4004,
+  "added": 30,
   "translation_budget": {
     "date": "2026-12-19",
-    "characters": 939
+    "characters": 1452
   },
   "nordic_filter": {
     "removed_from_archive": 0,
-    "excluded_on_fetch": 3,
+    "excluded_on_fetch": 2,
     "reasons": {
-      "sem_ligacao_a_liga": 3
+      "sem_ligacao_a_liga": 2
     },
     "samples": [
       {
         "id": "24602376dc5139ce42c9",
         "reason": "sem_ligacao_a_liga",
         "title": "M. Møller statistikk: mål, målgivende og kamper per sesong | All Football"
-      },
-      {
-        "id": "fbeb8724048e7442d0ff",
-        "reason": "sem_ligacao_a_liga",
-        "title": "Morten Karlsen statistikk: mål, målgivende og kamper per sesong | All Football"
       },
       {
         "id": "d031f530e0cdcaa4885b",
@@ -235,6 +230,6 @@
   },
   "translations_this_run": 8,
   "translations_failed_this_run": 0,
-  "danish_english_translated": 50,
+  "danish_english_translated": 51,
   "danish_english_pending": 0
 }
