@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-18T22:54:51+00:00",
+  "last_run": "2026-12-19T02:22:49+00:00",
   "first_run": "2026-11-08T15:27:30+00:00",
   "sources": [
     {
@@ -7,8 +7,8 @@
       "name": "Manchester United · oficial",
       "section": "manchester-united",
       "ok": true,
-      "count": 69,
-      "raw_count": 69,
+      "count": 70,
+      "raw_count": 70,
       "excluded": 0
     },
     {
@@ -43,8 +43,8 @@
       "name": "Primeira Liga · imprensa",
       "section": "primeira-liga",
       "ok": true,
-      "count": 51,
-      "raw_count": 51,
+      "count": 48,
+      "raw_count": 48,
       "excluded": 0
     },
     {
@@ -70,8 +70,8 @@
       "name": "FPA · competições",
       "section": "campeonato-portugues",
       "ok": true,
-      "count": 7,
-      "raw_count": 7,
+      "count": 8,
+      "raw_count": 8,
       "excluded": 0
     },
     {
@@ -79,8 +79,8 @@
       "name": "Andebol português · imprensa",
       "section": "campeonato-portugues",
       "ok": true,
-      "count": 28,
-      "raw_count": 28,
+      "count": 30,
+      "raw_count": 30,
       "excluded": 0
     },
     {
@@ -88,8 +88,8 @@
       "name": "FPA · Seleção portuguesa",
       "section": "selecao-portuguesa",
       "ok": true,
-      "count": 7,
-      "raw_count": 7,
+      "count": 10,
+      "raw_count": 10,
       "excluded": 0
     },
     {
@@ -142,8 +142,8 @@
       "name": "IHF · oficial",
       "section": "ihf",
       "ok": true,
-      "count": 14,
-      "raw_count": 14,
+      "count": 13,
+      "raw_count": 13,
       "excluded": 0
     },
     {
@@ -203,11 +203,11 @@
   ],
   "sources_total": 22,
   "sources_ok": 22,
-  "articles_total": 3978,
+  "articles_total": 3994,
   "added": 25,
   "translation_budget": {
-    "date": "2026-12-18",
-    "characters": 2826
+    "date": "2026-12-19",
+    "characters": 418
   },
   "nordic_filter": {
     "removed_from_archive": 0,
@@ -235,6 +235,6 @@
   },
   "translations_this_run": 8,
   "translations_failed_this_run": 0,
-  "danish_english_translated": 51,
+  "danish_english_translated": 50,
   "danish_english_pending": 0
 }
