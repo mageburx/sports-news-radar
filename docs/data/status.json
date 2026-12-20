@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-20T06:40:45+00:00",
+  "last_run": "2026-12-20T13:35:25+00:00",
   "first_run": "2026-11-08T15:27:30+00:00",
   "sources": [
     {
@@ -43,8 +43,8 @@
       "name": "Primeira Liga · imprensa",
       "section": "primeira-liga",
       "ok": true,
-      "count": 57,
-      "raw_count": 57,
+      "count": 52,
+      "raw_count": 52,
       "excluded": 0
     },
     {
@@ -70,8 +70,8 @@
       "name": "FPA · competições",
       "section": "campeonato-portugues",
       "ok": true,
-      "count": 6,
-      "raw_count": 6,
+      "count": 5,
+      "raw_count": 5,
       "excluded": 0
     },
     {
@@ -79,8 +79,8 @@
       "name": "Andebol português · imprensa",
       "section": "campeonato-portugues",
       "ok": true,
-      "count": 26,
-      "raw_count": 26,
+      "count": 22,
+      "raw_count": 22,
       "excluded": 0
     },
     {
@@ -124,8 +124,8 @@
       "name": "EHF · oficial",
       "section": "ehf",
       "ok": true,
-      "count": 55,
-      "raw_count": 55,
+      "count": 52,
+      "raw_count": 52,
       "excluded": 0
     },
     {
@@ -133,8 +133,8 @@
       "name": "EHF · imprensa",
       "section": "ehf",
       "ok": true,
-      "count": 31,
-      "raw_count": 31,
+      "count": 33,
+      "raw_count": 33,
       "excluded": 0
     },
     {
@@ -203,11 +203,11 @@
   ],
   "sources_total": 22,
   "sources_ok": 22,
-  "articles_total": 4016,
-  "added": 12,
+  "articles_total": 4008,
+  "added": 30,
   "translation_budget": {
     "date": "2026-12-20",
-    "characters": 933
+    "characters": 1541
   },
   "nordic_filter": {
     "removed_from_archive": 0,
@@ -225,6 +225,6 @@
   },
   "translations_this_run": 8,
   "translations_failed_this_run": 0,
-  "danish_english_translated": 51,
+  "danish_english_translated": 50,
   "danish_english_pending": 0
 }
