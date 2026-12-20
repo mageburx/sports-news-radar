@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-20T01:16:25+00:00",
+  "last_run": "2026-12-20T06:40:45+00:00",
   "first_run": "2026-11-08T15:27:30+00:00",
   "sources": [
     {
@@ -43,8 +43,8 @@
       "name": "Primeira Liga · imprensa",
       "section": "primeira-liga",
       "ok": true,
-      "count": 51,
-      "raw_count": 51,
+      "count": 57,
+      "raw_count": 57,
       "excluded": 0
     },
     {
@@ -62,8 +62,8 @@
       "section": "superliga-dinamarquesa",
       "ok": true,
       "count": 0,
-      "raw_count": 2,
-      "excluded": 2
+      "raw_count": 1,
+      "excluded": 1
     },
     {
       "id": "andebol-pt-oficial",
@@ -79,8 +79,8 @@
       "name": "Andebol português · imprensa",
       "section": "campeonato-portugues",
       "ok": true,
-      "count": 29,
-      "raw_count": 29,
+      "count": 26,
+      "raw_count": 26,
       "excluded": 0
     },
     {
@@ -124,8 +124,8 @@
       "name": "EHF · oficial",
       "section": "ehf",
       "ok": true,
-      "count": 57,
-      "raw_count": 57,
+      "count": 55,
+      "raw_count": 55,
       "excluded": 0
     },
     {
@@ -133,8 +133,8 @@
       "name": "EHF · imprensa",
       "section": "ehf",
       "ok": true,
-      "count": 29,
-      "raw_count": 29,
+      "count": 31,
+      "raw_count": 31,
       "excluded": 0
     },
     {
@@ -142,8 +142,8 @@
       "name": "IHF · oficial",
       "section": "ihf",
       "ok": true,
-      "count": 16,
-      "raw_count": 16,
+      "count": 14,
+      "raw_count": 14,
       "excluded": 0
     },
     {
@@ -151,8 +151,8 @@
       "name": "IHF · imprensa",
       "section": "ihf",
       "ok": true,
-      "count": 11,
-      "raw_count": 11,
+      "count": 12,
+      "raw_count": 12,
       "excluded": 0
     },
     {
@@ -203,24 +203,19 @@
   ],
   "sources_total": 22,
   "sources_ok": 22,
-  "articles_total": 4010,
-  "added": 9,
+  "articles_total": 4016,
+  "added": 12,
   "translation_budget": {
     "date": "2026-12-20",
-    "characters": 476
+    "characters": 933
   },
   "nordic_filter": {
     "removed_from_archive": 0,
-    "excluded_on_fetch": 2,
+    "excluded_on_fetch": 1,
     "reasons": {
-      "sem_ligacao_a_liga": 2
+      "sem_ligacao_a_liga": 1
     },
     "samples": [
-      {
-        "id": "24602376dc5139ce42c9",
-        "reason": "sem_ligacao_a_liga",
-        "title": "M. Møller statistikk: mål, målgivende og kamper per sesong | All Football"
-      },
       {
         "id": "d031f530e0cdcaa4885b",
         "reason": "sem_ligacao_a_liga",
