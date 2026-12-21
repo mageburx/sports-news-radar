@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-21T09:24:40+00:00",
+  "last_run": "2026-12-21T19:52:41+00:00",
   "first_run": "2026-11-08T15:27:30+00:00",
   "sources": [
     {
@@ -43,8 +43,8 @@
       "name": "Primeira Liga · imprensa",
       "section": "primeira-liga",
       "ok": true,
-      "count": 54,
-      "raw_count": 54,
+      "count": 53,
+      "raw_count": 53,
       "excluded": 0
     },
     {
@@ -70,8 +70,8 @@
       "name": "FPA · competições",
       "section": "campeonato-portugues",
       "ok": true,
-      "count": 5,
-      "raw_count": 5,
+      "count": 6,
+      "raw_count": 6,
       "excluded": 0
     },
     {
@@ -79,8 +79,8 @@
       "name": "Andebol português · imprensa",
       "section": "campeonato-portugues",
       "ok": true,
-      "count": 18,
-      "raw_count": 18,
+      "count": 17,
+      "raw_count": 17,
       "excluded": 0
     },
     {
@@ -133,8 +133,8 @@
       "name": "EHF · imprensa",
       "section": "ehf",
       "ok": true,
-      "count": 49,
-      "raw_count": 49,
+      "count": 51,
+      "raw_count": 51,
       "excluded": 0
     },
     {
@@ -142,8 +142,8 @@
       "name": "IHF · oficial",
       "section": "ihf",
       "ok": true,
-      "count": 18,
-      "raw_count": 18,
+      "count": 17,
+      "raw_count": 17,
       "excluded": 0
     },
     {
@@ -151,8 +151,8 @@
       "name": "IHF · imprensa",
       "section": "ihf",
       "ok": true,
-      "count": 14,
-      "raw_count": 14,
+      "count": 24,
+      "raw_count": 24,
       "excluded": 0
     },
     {
@@ -203,11 +203,11 @@
   ],
   "sources_total": 22,
   "sources_ok": 22,
-  "articles_total": 4076,
-  "added": 39,
+  "articles_total": 4082,
+  "added": 49,
   "translation_budget": {
     "date": "2026-12-21",
-    "characters": 1111
+    "characters": 1209
   },
   "nordic_filter": {
     "removed_from_archive": 0,
@@ -215,8 +215,8 @@
     "reasons": {},
     "samples": []
   },
-  "translations_this_run": 8,
-  "translations_failed_this_run": 0,
+  "translations_this_run": 0,
+  "translations_failed_this_run": 2,
   "danish_english_translated": 47,
-  "danish_english_pending": 0
+  "danish_english_pending": 1
 }
