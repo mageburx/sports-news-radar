@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-22T16:59:58+00:00",
+  "last_run": "2026-12-22T22:13:28+00:00",
   "first_run": "2026-11-08T15:27:30+00:00",
   "sources": [
     {
@@ -79,8 +79,8 @@
       "name": "Andebol português · imprensa",
       "section": "campeonato-portugues",
       "ok": true,
-      "count": 19,
-      "raw_count": 19,
+      "count": 18,
+      "raw_count": 18,
       "excluded": 0
     },
     {
@@ -97,8 +97,8 @@
       "name": "Seleção portuguesa · imprensa",
       "section": "selecao-portuguesa",
       "ok": true,
-      "count": 3,
-      "raw_count": 3,
+      "count": 2,
+      "raw_count": 2,
       "excluded": 0
     },
     {
@@ -124,8 +124,8 @@
       "name": "EHF · oficial",
       "section": "ehf",
       "ok": true,
-      "count": 46,
-      "raw_count": 46,
+      "count": 42,
+      "raw_count": 42,
       "excluded": 0
     },
     {
@@ -133,8 +133,8 @@
       "name": "EHF · imprensa",
       "section": "ehf",
       "ok": true,
-      "count": 58,
-      "raw_count": 58,
+      "count": 57,
+      "raw_count": 57,
       "excluded": 0
     },
     {
@@ -151,8 +151,8 @@
       "name": "IHF · imprensa",
       "section": "ihf",
       "ok": true,
-      "count": 26,
-      "raw_count": 26,
+      "count": 27,
+      "raw_count": 27,
       "excluded": 0
     },
     {
@@ -203,11 +203,11 @@
   ],
   "sources_total": 22,
   "sources_ok": 22,
-  "articles_total": 4051,
-  "added": 27,
+  "articles_total": 4008,
+  "added": 26,
   "translation_budget": {
     "date": "2026-12-22",
-    "characters": 1696
+    "characters": 2276
   },
   "nordic_filter": {
     "removed_from_archive": 0,
@@ -217,6 +217,6 @@
   },
   "translations_this_run": 8,
   "translations_failed_this_run": 0,
-  "danish_english_translated": 50,
+  "danish_english_translated": 49,
   "danish_english_pending": 0
 }
