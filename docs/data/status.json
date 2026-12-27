@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-27T18:58:35+00:00",
+  "last_run": "2026-12-27T23:00:00+00:00",
   "first_run": "2026-11-08T15:27:30+00:00",
   "sources": [
     {
@@ -24,10 +24,9 @@
       "id": "mu-pt",
       "name": "Manchester United · Portugal",
       "section": "manchester-united",
-      "ok": true,
-      "count": 70,
-      "raw_count": 70,
-      "excluded": 0
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Manchester+United%22+futebol+when%3A7d&hl=pt-PT&gl=PT&c"
     },
     {
       "id": "liga-oficial",
@@ -43,8 +42,8 @@
       "name": "Primeira Liga · imprensa",
       "section": "primeira-liga",
       "ok": true,
-      "count": 48,
-      "raw_count": 48,
+      "count": 46,
+      "raw_count": 46,
       "excluded": 0
     },
     {
@@ -79,8 +78,8 @@
       "name": "Andebol português · imprensa",
       "section": "campeonato-portugues",
       "ok": true,
-      "count": 8,
-      "raw_count": 8,
+      "count": 7,
+      "raw_count": 7,
       "excluded": 0
     },
     {
@@ -124,8 +123,8 @@
       "name": "EHF · oficial",
       "section": "ehf",
       "ok": true,
-      "count": 5,
-      "raw_count": 5,
+      "count": 3,
+      "raw_count": 3,
       "excluded": 0
     },
     {
@@ -133,8 +132,8 @@
       "name": "EHF · imprensa",
       "section": "ehf",
       "ok": true,
-      "count": 56,
-      "raw_count": 56,
+      "count": 47,
+      "raw_count": 47,
       "excluded": 0
     },
     {
@@ -151,8 +150,8 @@
       "name": "IHF · imprensa",
       "section": "ihf",
       "ok": true,
-      "count": 25,
-      "raw_count": 25,
+      "count": 13,
+      "raw_count": 13,
       "excluded": 0
     },
     {
@@ -202,12 +201,12 @@
     }
   ],
   "sources_total": 22,
-  "sources_ok": 22,
-  "articles_total": 3811,
-  "added": 30,
+  "sources_ok": 21,
+  "articles_total": 3801,
+  "added": 21,
   "translation_budget": {
     "date": "2026-12-27",
-    "characters": 1269
+    "characters": 1842
   },
   "nordic_filter": {
     "removed_from_archive": 0,
@@ -228,14 +227,14 @@
         "title": "Brann (k) vs Stabæk (k), Toppserien - 6. juni 14:00"
       },
       {
-        "id": "a2aa456638c360ee812c",
-        "reason": "sem_ligacao_a_liga",
-        "title": "FK Haugesund (k) vs Åsane (k), Toppserien - 10. april 14:00"
-      },
-      {
         "id": "eb1cf00c6a57c225643f",
         "reason": "sem_ligacao_a_liga",
         "title": "Hønefoss (k) vs Molde (k), Toppserien - 28. august 14:00"
+      },
+      {
+        "id": "a2aa456638c360ee812c",
+        "reason": "sem_ligacao_a_liga",
+        "title": "FK Haugesund (k) vs Åsane (k), Toppserien - 10. april 14:00"
       },
       {
         "id": "5d49f05175642b4d3edf",
