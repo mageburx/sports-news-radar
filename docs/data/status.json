@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-27T06:06:21+00:00",
+  "last_run": "2026-12-27T13:42:37+00:00",
   "first_run": "2026-11-08T15:27:30+00:00",
   "sources": [
     {
@@ -34,8 +34,8 @@
       "name": "Liga Portugal · oficial",
       "section": "primeira-liga",
       "ok": true,
-      "count": 55,
-      "raw_count": 55,
+      "count": 39,
+      "raw_count": 39,
       "excluded": 0
     },
     {
@@ -43,8 +43,8 @@
       "name": "Primeira Liga · imprensa",
       "section": "primeira-liga",
       "ok": true,
-      "count": 46,
-      "raw_count": 46,
+      "count": 47,
+      "raw_count": 47,
       "excluded": 0
     },
     {
@@ -124,8 +124,8 @@
       "name": "EHF · oficial",
       "section": "ehf",
       "ok": true,
-      "count": 10,
-      "raw_count": 10,
+      "count": 7,
+      "raw_count": 7,
       "excluded": 0
     },
     {
@@ -133,8 +133,8 @@
       "name": "EHF · imprensa",
       "section": "ehf",
       "ok": true,
-      "count": 63,
-      "raw_count": 63,
+      "count": 59,
+      "raw_count": 59,
       "excluded": 0
     },
     {
@@ -151,8 +151,8 @@
       "name": "IHF · imprensa",
       "section": "ihf",
       "ok": true,
-      "count": 27,
-      "raw_count": 27,
+      "count": 26,
+      "raw_count": 26,
       "excluded": 0
     },
     {
@@ -161,8 +161,8 @@
       "section": "superliga-dinamarquesa",
       "ok": true,
       "count": 0,
-      "raw_count": 3,
-      "excluded": 3
+      "raw_count": 5,
+      "excluded": 5
     },
     {
       "id": "dk-andebol-clubes",
@@ -196,31 +196,36 @@
       "name": "Tophåndbold · notícias oficiais",
       "section": "campeonato-dinamarques",
       "ok": true,
-      "count": 14,
-      "raw_count": 14,
+      "count": 13,
+      "raw_count": 13,
       "excluded": 0
     }
   ],
   "sources_total": 22,
   "sources_ok": 22,
-  "articles_total": 3829,
-  "added": 20,
+  "articles_total": 3821,
+  "added": 33,
   "translation_budget": {
     "date": "2026-12-27",
-    "characters": 452
+    "characters": 930
   },
   "nordic_filter": {
     "removed_from_archive": 0,
-    "excluded_on_fetch": 4,
+    "excluded_on_fetch": 6,
     "reasons": {
       "origem_norueguesa": 1,
-      "sem_ligacao_a_liga": 3
+      "sem_ligacao_a_liga": 5
     },
     "samples": [
       {
         "id": "be87c9f83ac5ae40a305",
         "reason": "origem_norueguesa",
         "title": "Minnes Solér: – I kveld tar jeg meg en stor whisky for Erik"
+      },
+      {
+        "id": "b1024ba7358a79573a88",
+        "reason": "sem_ligacao_a_liga",
+        "title": "Brann (k) vs Stabæk (k), Toppserien - 6. juni 14:00"
       },
       {
         "id": "eb1cf00c6a57c225643f",
@@ -231,6 +236,11 @@
         "id": "a2aa456638c360ee812c",
         "reason": "sem_ligacao_a_liga",
         "title": "FK Haugesund (k) vs Åsane (k), Toppserien - 10. april 14:00"
+      },
+      {
+        "id": "5d49f05175642b4d3edf",
+        "reason": "sem_ligacao_a_liga",
+        "title": "Lyn Fotball (k) vs FK Haugesund (k), Toppserien - 30. oktober 14:00"
       },
       {
         "id": "e8a35e53f068231582c8",
