@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-27T23:00:00+00:00",
+  "last_run": "2026-12-28T02:58:45+00:00",
   "first_run": "2026-11-08T15:27:30+00:00",
   "sources": [
     {
@@ -24,17 +24,18 @@
       "id": "mu-pt",
       "name": "Manchester United · Portugal",
       "section": "manchester-united",
-      "ok": false,
-      "count": 0,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Manchester+United%22+futebol+when%3A7d&hl=pt-PT&gl=PT&c"
+      "ok": true,
+      "count": 70,
+      "raw_count": 70,
+      "excluded": 0
     },
     {
       "id": "liga-oficial",
       "name": "Liga Portugal · oficial",
       "section": "primeira-liga",
       "ok": true,
-      "count": 34,
-      "raw_count": 34,
+      "count": 32,
+      "raw_count": 32,
       "excluded": 0
     },
     {
@@ -42,8 +43,8 @@
       "name": "Primeira Liga · imprensa",
       "section": "primeira-liga",
       "ok": true,
-      "count": 46,
-      "raw_count": 46,
+      "count": 47,
+      "raw_count": 47,
       "excluded": 0
     },
     {
@@ -69,8 +70,8 @@
       "name": "FPA · competições",
       "section": "campeonato-portugues",
       "ok": true,
-      "count": 3,
-      "raw_count": 3,
+      "count": 2,
+      "raw_count": 2,
       "excluded": 0
     },
     {
@@ -87,8 +88,8 @@
       "name": "FPA · Seleção portuguesa",
       "section": "selecao-portuguesa",
       "ok": true,
-      "count": 7,
-      "raw_count": 7,
+      "count": 8,
+      "raw_count": 8,
       "excluded": 0
     },
     {
@@ -96,8 +97,8 @@
       "name": "Seleção portuguesa · imprensa",
       "section": "selecao-portuguesa",
       "ok": true,
-      "count": 4,
-      "raw_count": 4,
+      "count": 3,
+      "raw_count": 3,
       "excluded": 0
     },
     {
@@ -132,8 +133,8 @@
       "name": "EHF · imprensa",
       "section": "ehf",
       "ok": true,
-      "count": 47,
-      "raw_count": 47,
+      "count": 43,
+      "raw_count": 43,
       "excluded": 0
     },
     {
@@ -201,12 +202,12 @@
     }
   ],
   "sources_total": 22,
-  "sources_ok": 21,
-  "articles_total": 3801,
-  "added": 21,
+  "sources_ok": 22,
+  "articles_total": 3813,
+  "added": 23,
   "translation_budget": {
-    "date": "2026-12-27",
-    "characters": 1842
+    "date": "2026-12-28",
+    "characters": 484
   },
   "nordic_filter": {
     "removed_from_archive": 0,
