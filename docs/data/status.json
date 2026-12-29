@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-28T22:46:50+00:00",
+  "last_run": "2026-12-29T04:45:55+00:00",
   "first_run": "2026-11-08T15:27:30+00:00",
   "sources": [
     {
@@ -34,8 +34,8 @@
       "name": "Liga Portugal · oficial",
       "section": "primeira-liga",
       "ok": true,
-      "count": 39,
-      "raw_count": 39,
+      "count": 60,
+      "raw_count": 60,
       "excluded": 0
     },
     {
@@ -43,8 +43,8 @@
       "name": "Primeira Liga · imprensa",
       "section": "primeira-liga",
       "ok": true,
-      "count": 47,
-      "raw_count": 47,
+      "count": 49,
+      "raw_count": 49,
       "excluded": 0
     },
     {
@@ -70,8 +70,8 @@
       "name": "FPA · competições",
       "section": "campeonato-portugues",
       "ok": true,
-      "count": 4,
-      "raw_count": 4,
+      "count": 3,
+      "raw_count": 3,
       "excluded": 0
     },
     {
@@ -116,8 +116,8 @@
       "section": "campeonato-dinamarques",
       "ok": true,
       "count": 0,
-      "raw_count": 1,
-      "excluded": 1
+      "raw_count": 2,
+      "excluded": 2
     },
     {
       "id": "ehf-oficial",
@@ -133,8 +133,8 @@
       "name": "EHF · imprensa",
       "section": "ehf",
       "ok": true,
-      "count": 37,
-      "raw_count": 37,
+      "count": 26,
+      "raw_count": 26,
       "excluded": 0
     },
     {
@@ -151,8 +151,8 @@
       "name": "IHF · imprensa",
       "section": "ihf",
       "ok": true,
-      "count": 9,
-      "raw_count": 9,
+      "count": 11,
+      "raw_count": 11,
       "excluded": 0
     },
     {
@@ -161,8 +161,8 @@
       "section": "superliga-dinamarquesa",
       "ok": true,
       "count": 0,
-      "raw_count": 5,
-      "excluded": 5
+      "raw_count": 4,
+      "excluded": 4
     },
     {
       "id": "dk-andebol-clubes",
@@ -203,18 +203,18 @@
   ],
   "sources_total": 22,
   "sources_ok": 22,
-  "articles_total": 3765,
-  "added": 54,
+  "articles_total": 3792,
+  "added": 43,
   "translation_budget": {
-    "date": "2026-12-28",
-    "characters": 1168
+    "date": "2026-12-29",
+    "characters": 517
   },
   "nordic_filter": {
     "removed_from_archive": 0,
     "excluded_on_fetch": 8,
     "reasons": {
-      "origem_norueguesa": 3,
-      "sem_ligacao_a_liga": 5
+      "origem_norueguesa": 4,
+      "sem_ligacao_a_liga": 4
     },
     "samples": [
       {
@@ -228,9 +228,9 @@
         "title": "TV 2 Livesport - Kampoversikt, resultater, statistikk, nyheter og målshow"
       },
       {
-        "id": "b1024ba7358a79573a88",
-        "reason": "sem_ligacao_a_liga",
-        "title": "Brann (k) vs Stabæk (k), Toppserien - 6. juni 14:00"
+        "id": "374edb99a18f2fa705a4",
+        "reason": "origem_norueguesa",
+        "title": "Livesport"
       },
       {
         "id": "eb1cf00c6a57c225643f",
@@ -261,6 +261,6 @@
   },
   "translations_this_run": 8,
   "translations_failed_this_run": 0,
-  "danish_english_translated": 36,
+  "danish_english_translated": 35,
   "danish_english_pending": 0
 }
