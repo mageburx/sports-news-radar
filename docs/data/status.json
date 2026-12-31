@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-31T08:03:25+00:00",
+  "last_run": "2026-12-31T16:33:01+00:00",
   "first_run": "2026-11-08T15:27:30+00:00",
   "sources": [
     {
@@ -7,8 +7,8 @@
       "name": "Manchester United · oficial",
       "section": "manchester-united",
       "ok": true,
-      "count": 70,
-      "raw_count": 70,
+      "count": 69,
+      "raw_count": 69,
       "excluded": 0
     },
     {
@@ -70,8 +70,8 @@
       "name": "FPA · competições",
       "section": "campeonato-portugues",
       "ok": true,
-      "count": 2,
-      "raw_count": 2,
+      "count": 3,
+      "raw_count": 3,
       "excluded": 0
     },
     {
@@ -79,8 +79,8 @@
       "name": "Andebol português · imprensa",
       "section": "campeonato-portugues",
       "ok": true,
-      "count": 3,
-      "raw_count": 3,
+      "count": 4,
+      "raw_count": 4,
       "excluded": 0
     },
     {
@@ -151,8 +151,8 @@
       "name": "IHF · imprensa",
       "section": "ihf",
       "ok": true,
-      "count": 13,
-      "raw_count": 13,
+      "count": 11,
+      "raw_count": 11,
       "excluded": 0
     },
     {
@@ -161,8 +161,8 @@
       "section": "superliga-dinamarquesa",
       "ok": true,
       "count": 0,
-      "raw_count": 2,
-      "excluded": 2
+      "raw_count": 1,
+      "excluded": 1
     },
     {
       "id": "dk-andebol-clubes",
@@ -203,18 +203,18 @@
   ],
   "sources_total": 22,
   "sources_ok": 22,
-  "articles_total": 3807,
-  "added": 34,
+  "articles_total": 3754,
+  "added": 24,
   "translation_budget": {
     "date": "2026-12-31",
-    "characters": 984
+    "characters": 1461
   },
   "nordic_filter": {
     "removed_from_archive": 0,
-    "excluded_on_fetch": 4,
+    "excluded_on_fetch": 3,
     "reasons": {
       "origem_norueguesa": 2,
-      "sem_ligacao_a_liga": 2
+      "sem_ligacao_a_liga": 1
     },
     "samples": [
       {
@@ -228,14 +228,9 @@
         "title": "Livesport"
       },
       {
-        "id": "eb1cf00c6a57c225643f",
+        "id": "5d49f05175642b4d3edf",
         "reason": "sem_ligacao_a_liga",
-        "title": "Hønefoss (k) vs Molde (k), Toppserien - 28. august 14:00"
-      },
-      {
-        "id": "e8a35e53f068231582c8",
-        "reason": "sem_ligacao_a_liga",
-        "title": "Brann (k) vs Lyn Fotball (k), Toppserien - 26. maj 18:00"
+        "title": "Lyn Fotball (k) vs FK Haugesund (k), Toppserien - 30. oktober 14:00"
       }
     ]
   },
