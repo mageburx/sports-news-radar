@@ -1,5 +1,5 @@
 {
-  "last_run": "2027-01-02T09:22:44+00:00",
+  "last_run": "2027-01-02T16:29:28+00:00",
   "first_run": "2026-11-08T15:27:30+00:00",
   "sources": [
     {
@@ -7,8 +7,8 @@
       "name": "Manchester United · oficial",
       "section": "manchester-united",
       "ok": true,
-      "count": 70,
-      "raw_count": 70,
+      "count": 69,
+      "raw_count": 69,
       "excluded": 0
     },
     {
@@ -43,8 +43,8 @@
       "name": "Primeira Liga · imprensa",
       "section": "primeira-liga",
       "ok": true,
-      "count": 45,
-      "raw_count": 45,
+      "count": 46,
+      "raw_count": 46,
       "excluded": 0
     },
     {
@@ -79,8 +79,8 @@
       "name": "Andebol português · imprensa",
       "section": "campeonato-portugues",
       "ok": true,
-      "count": 4,
-      "raw_count": 4,
+      "count": 5,
+      "raw_count": 5,
       "excluded": 0
     },
     {
@@ -97,8 +97,8 @@
       "name": "Seleção portuguesa · imprensa",
       "section": "selecao-portuguesa",
       "ok": true,
-      "count": 13,
-      "raw_count": 13,
+      "count": 14,
+      "raw_count": 14,
       "excluded": 0
     },
     {
@@ -133,8 +133,8 @@
       "name": "EHF · imprensa",
       "section": "ehf",
       "ok": true,
-      "count": 10,
-      "raw_count": 10,
+      "count": 11,
+      "raw_count": 11,
       "excluded": 0
     },
     {
@@ -142,8 +142,8 @@
       "name": "IHF · oficial",
       "section": "ihf",
       "ok": true,
-      "count": 8,
-      "raw_count": 8,
+      "count": 9,
+      "raw_count": 9,
       "excluded": 0
     },
     {
@@ -203,11 +203,11 @@
   ],
   "sources_total": 22,
   "sources_ok": 22,
-  "articles_total": 3598,
-  "added": 14,
+  "articles_total": 3585,
+  "added": 34,
   "translation_budget": {
     "date": "2027-01-02",
-    "characters": 1021
+    "characters": 1549
   },
   "nordic_filter": {
     "removed_from_archive": 0,
